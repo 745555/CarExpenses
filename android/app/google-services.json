@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "142625133062",
+    "project_id": "ezooproject",
+    "storage_bucket": "ezooproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142625133062:android:7924537f5a4893b90d6987",
+        "android_client_info": {
+          "package_name": "com.example.ezoo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQmf_wQWa6ltDYduTPa16PoKfkDZgfk5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
